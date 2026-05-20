@@ -2,5 +2,5 @@
   "name": "Turistei",
   "description": "Plataforma de turismo hiperlocal que conecta moradores a experiências autênticas e rolês 0800.",
   "requestFramePermissions": ["geolocation"],
-  "majorCapabilities": ["Hyperlocal Discovery", "Real-time Occupancy", "Budget-friendly Filtering"]
+  "majorCapabilities": ["Descoberta Hiperlocal", "Lotação em Tempo Real", "Filtros Acessíveis"]
 }
