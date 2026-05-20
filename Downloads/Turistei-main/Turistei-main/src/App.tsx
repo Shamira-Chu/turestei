@@ -5,6 +5,7 @@ import FilterBar from './components/FilterBar';
 import PlaceCard from './components/PlaceCard';
 import PlaceDetails from './components/PlaceDetails';
 import LoginModal from './components/LoginModal';
+import PlansScreen from './components/PlansScreen';
 import { PLACES } from './data';
 import { CategoryFilter, Place } from './types';
 import { motion, AnimatePresence } from 'motion/react';
@@ -171,6 +172,9 @@ export default function App() {
           </div>
         </aside>
       </main>
+
+      {/* Tela de Planos adicionada aqui no final para você tirar o print */}
+      <PlansScreen />
 
       <footer className="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t border-black/5 flex flex-col sm:flex-row justify-between text-[10px] uppercase tracking-[0.2em] font-bold text-zinc-400 gap-4">
         <div>© 2026 Turistei — Inteligência Hiperlocal</div>
